@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feliz cumple anita </title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Canvas para la animación -->
+    <canvas id="canvas"></canvas>
+
+    <!-- Dos GIFs que aparecen abajo -->
+    <img id="gif1" src="https://i.pinimg.com/originals/e5/c5/4c/e5c54cd43fd75a7ec5b7cf0f65838ec3.gif" alt="GIF 1" />
+    <img id="gif2" src="https://i.pinimg.com/originals/e5/c5/4c/e5c54cd43fd75a7ec5b7cf0f65838ec3.gif" alt="GIF 2" />
+
+    <!-- Aquí se carga el script (ojo: el nombre exacto) -->
+    <script src="script.js"></script>
+</body>
+</html>
